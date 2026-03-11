@@ -1,0 +1,85 @@
+/* Opción alternativa con degradado */
+body {
+    background: radial-gradient(circle, #006400 0%, #002200 100%);
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.game-layout {
+    display: flex; /* Para poner los paneles lado a lado */
+    background-color: #fff;
+    border: 3px solid #333;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+/* ZONA DE JUEGO */
+#game-canvas-container {
+    padding: 10px;
+    border-right: 2px solid #ccc; /* La línea vertical divisoria */
+}
+
+#gameCanvas {
+    background-color: #000; /* Fondo negro para el juego */
+    border: 1px solid #333;
+}
+
+/* ZONA DE CONTROL */
+#control-panel {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around; /* Para espaciar puntos y velocidad */
+    padding: 20px;
+    min-width: 150px;
+}
+
+#score-display {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    text-align: center;
+}
+
+#speed-control-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+#speed-control-container .label {
+    font-size: 18px;
+    color: #555;
+}
+
+#speed-controls {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+button {
+    padding: 10px 15px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: #ddd;
+    border: 1px solid #999;
+    border-radius: 4px;
+}
+
+button:hover {
+    background-color: #ccc;
+}
+
+#current-speed {
+    font-size: 22px;
+    font-weight: bold;
+    color: #333;
+    width: 30px;
+    text-align: center;
+}

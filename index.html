@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-layout">
+        <div id="game-canvas-container">
+            <canvas id="gameCanvas" width="500" height="400"></canvas>
+        </div>
+
+        <div id="control-panel">
+            <div id="score-display">Puntos: <span id="current-score">0</span></div>
+
+            <div id="speed-control-container">
+                <div class="label">Velocidad</div>
+                <div id="speed-controls">
+                    <button id="speed-down">-</button>
+                    <span id="current-speed">5</span> <button id="speed-up">+</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
